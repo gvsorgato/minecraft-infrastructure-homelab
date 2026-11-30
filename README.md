@@ -20,7 +20,7 @@ The main objective is to develop and demonstrate practical infrastructure and IT
 - Minecraft Java Vanilla
 - Zabbix Server 7.0 LTS
 - Zabbix Agent
-- MySQL
+- PostgreSQL
 - Bash Scripting
 - systemd
 - Cron
